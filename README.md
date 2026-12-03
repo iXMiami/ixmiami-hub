@@ -12,7 +12,7 @@ Ponto de partida para tudo que o Marcos (conta GitHub **iXMiami**) faz: as marca
 | **Miami iX · time de IA** | Agentes, skills, marca e segundo cérebro (privado) | [miami-ix-claude](https://github.com/iXMiami/miami-ix-claude) | — |
 | **Miami Versum** | Marca própria. Estúdio criativo | [miami-versum](https://github.com/iXMiami/miami-versum) | https://ixmiami.github.io/miami-versum/ · produção https://miamiversum.com (Netlify `miamiversum`) |
 | **Space Coast** | Cliente. Space Coast Services Management, housekeeping hoteleiro (FL, SC, AL) | [space-coast](https://github.com/iXMiami/space-coast) | https://ixmiami.github.io/space-coast/ |
-| **Flávia Duarte** | Cliente | [flavia-duarte-preview](https://github.com/iXMiami/flavia-duarte-preview) | https://ixmiami.github.io/flavia-duarte-preview/ |
+| **Flávia Duarte** | Cliente | [flavia-duarte-preview](https://github.com/iXMiami/flavia-duarte-preview) | provavelmente https://ixmiami.github.io/flavia-duarte-preview/ (confirmar) |
 | **Tony Koike** | Cliente | [tonykoike](https://github.com/iXMiami/tonykoike) | — |
 | **Enso** | Cliente (yoenso.com). Sem repositório aqui ainda | — | https://yoenso.com |
 
