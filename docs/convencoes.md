@@ -10,9 +10,10 @@
 - Esta central (`ixmiami-hub`) tem o índice de todos.
 
 ## Prévias e produção
-- Prévias para cliente: GitHub Pages do próprio repositório (Settings → Pages → `main` / raiz). Link: `https://ixmiami.github.io/<repo>/`. Repositório precisa ser público para o Pages grátis.
+- **Todas as prévias de site = só GitHub Pages.** Link: `https://ixmiami.github.io/<repo>/` (Settings → Pages → `main` / raiz ou pasta `site/` quando o repo assim definir). Repositório público para o Pages grátis. **Nunca usar Netlify para prévia, staging ou preview** — nem projeto novo, nem draft, nem URL `*.netlify.app` de revisão.
+- A mesma regra vale para **sites de cliente** (Arkansas VII, Space Coast, Lindell, etc.) e para marcas próprias enquanto estiverem em prévia.
+- **Netlify = só produção / projeto final**, e só depois de ok explícito do Marcos. Exemplos de produção: miamiix.one (`miamiixai`, com funções `/api/*`) e miamiversum.com (`miamiversum`). Os repositórios são a fonte; publicar no Netlify sem ok é proibido.
 - O Marcos só criou spacecoast1.netlify.app porque ainda não usava o GitHub. Ele guarda a proposta comercial da Space Coast: não sobrescrever.
-- Produção das marcas próprias continua no Netlify: miamiix.one (`miamiixai`, com funções `/api/*`) e miamiversum.com (`miamiversum`). Os repositórios são cópia/fonte; não publicar no Netlify sem ok.
 
 ## Ferramentas
 - O Marcos usa o **Grok Build** pelo app **Cursor** do GitHub, instalado com "Only select repositories". Todo repositório novo precisa ser adicionado lá: github.com/settings/installations → Cursor → Configure → Select repositories.
