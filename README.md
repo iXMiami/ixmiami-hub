@@ -14,6 +14,7 @@ Ponto de partida para tudo que o Marcos (conta GitHub **iXMiami**) faz: as marca
 | **Space Coast** | Cliente. Space Coast Services Management, housekeeping hoteleiro (FL, SC, AL) | [space-coast](https://github.com/iXMiami/space-coast) | https://ixmiami.github.io/space-coast/ |
 | **Flávia Duarte** | Cliente | [flavia-duarte-preview](https://github.com/iXMiami/flavia-duarte-preview) | provavelmente https://ixmiami.github.io/flavia-duarte-preview/ (confirmar) |
 | **Tony Koike** | Cliente | [tonykoike](https://github.com/iXMiami/tonykoike) | — |
+| **Lindell Book / What Are the Odds?** | Conceito experiência web (prévia canônica) | [wato-concept.github.io](https://github.com/wato-concept/wato-concept.github.io) · fonte privada [miamiix-odds-concept-source](https://github.com/iXMiami/miamiix-odds-concept-source) | https://wato-concept.github.io/ |
 | **Enso** | Cliente (yoenso.com). Sem repositório aqui ainda | — | https://yoenso.com |
 
 Resumo de cada um em [`clientes/`](clientes/).
