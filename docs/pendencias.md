@@ -4,6 +4,8 @@
 - Trazer para `miami-ix/netlify/` o código das 4 funções (`/api/chat`, `/api/eleven-session`, `/api/voice-session`, `/api/weather`), a edge function e o `netlify.toml`. Estão numa pasta no Mac/iCloud do Marcos (não é ~/Projetos). Falta ele dizer qual pasta.
 
 ## Space Coast (depende do cliente)
+- Validar o preview da revitalização e fazer o merge do PR #1 (publica em /preview/).
+- Confirmar "200+ empresas" e "20+ anos"; autorização para mostrar marcas/logos de hotéis; aprovar o novo símbolo.
 - Fotos reais das equipes e hotéis.
 - Tempo de operação ("20+ anos" conflita com rodapé 2022-2025).
 - Destino dos formulários (Netlify Forms, Formspree ou e-mail).
