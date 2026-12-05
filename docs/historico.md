@@ -2,6 +2,9 @@
 
 Linha do tempo do que o Marcos pediu e do que foi feito. Mais novo no topo.
 
+## 05/12/2026
+- **Space Coast: revitalização "The Invisible Architecture of Hospitality".** Master prompt do Marcos. Nova experiência em 10 capítulos construída em `space-coast/preview/` (EN/ES/PT, formulários em modo demonstrativo, fotografia conceitual do Unsplash, só dados publicados pelo cliente). Versão da raiz intacta. PR #1 no repositório aguardando validação do Marcos.
+
 ## 03/12/2026
 - **Central no GitHub.** Marcos pediu que tudo que o Claude sabe no projeto esteja no GitHub, organizado para outras IAs. Criado este repositório (`ixmiami-hub`) com índice, regras, histórico, pendências e cópia da memória. Space Coast ganhou `AGENTS.md` e `docs/decisoes-e-notas.md`.
 - **Miami iX e Miami Versum no GitHub.** Criados `miami-ix` e `miami-versum` (públicos) com cópia fiel dos sites no ar, `AGENTS.md` e `docs/`. Prévia da Versum em https://ixmiami.github.io/miami-versum/. A do Miami iX continua sendo miamiix.one, porque a Mia depende das funções do Netlify. Nada foi alterado no Netlify.
