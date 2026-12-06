@@ -1,3 +1,5 @@
+A governança carregada na sessão do operador prevalece sobre este arquivo em prévia, assinatura e publicação. Não copie essa governança para cá.
+
 # Guia para agentes de IA (Grok Build, Cursor, Claude, Codex)
 
 Você está na central de projetos do Marcos (conta GitHub iXMiami). Fale com ele em **português brasileiro**.
